@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [Bugpit](https://www.bugpit.dev/) - Browser game for practising system design: build a backend from servers, caches, databases and queues, send it traffic and watch what fails, with the monthly cost. 91 levels and 10 timed interview rounds, free to start with a paid tier.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
