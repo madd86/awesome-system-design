@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [System Design Interview Solutions in Excalidraw](https://github.com/linnykoleh/awesome-system-design) - Solutions to 36 system design interview problems drawn in Excalidraw, each with its editable board, plus an interview playbook, fundamentals, patterns and study notes that name their sources.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
