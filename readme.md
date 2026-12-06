@@ -350,3 +350,5 @@ A collection of videos based on distributed systems.
 ## Security
 
 - [Camada](https://www.camada.app/) - Keeps bad actors out of an app with logins, signups or a checkout. An SDK middleware reports request events, an AI analyst reviews whole sessions and writes a verdict with the evidence, and the app enforces the resulting blocklist in memory. MIT licensed SDKs for Node, Python, Go, PHP, Ruby, Java and .NET.
+
+- [AWS IP Ranges Cloud Security MCP](https://github.com/theluckystrike/aws-ip-ranges-cloud-security-mcp) - Open-source Model Context Protocol server for live AWS IPv4 and IPv6 CIDR prefix lookups, region and service filtering, and firewall allowlist checks with zero API keys.
