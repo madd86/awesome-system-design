@@ -56,6 +56,7 @@ Started By Gabriel Leon de Mattos
 - [Design Pattern for Distributed Systems](https://www.codemag.com/Article/1909071/Design-Patterns-for-Distributed-Systems) - Article talking about some patterns as well as some technologies to be considered.
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
+- [System Design: The Complete Beginner’s Guide to Building Modern & Scalable AI Software Systems (2026)](https://s4stack.com/system-design-guide/) - Introductory guide to system design concepts.
 
 ## Advanced
 
