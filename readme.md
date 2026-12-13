@@ -36,6 +36,7 @@ Started By Gabriel Leon de Mattos
 - [Hadoop Ecosystem](#Hadoop-Ecosystem)
 - [REST Framework](#REST-Framework)
 - [Security](#Security)
+- [Architecture Diagramming](#Architecture-Diagramming)
 
 [Bonus](#bonus)
 
@@ -350,3 +351,11 @@ A collection of videos based on distributed systems.
 ## Security
 
 - [Camada](https://www.camada.app/) - Keeps bad actors out of an app with logins, signups or a checkout. An SDK middleware reports request events, an AI analyst reviews whole sessions and writes a verdict with the evidence, and the app enforces the resulting blocklist in memory. MIT licensed SDKs for Node, Python, Go, PHP, Ruby, Java and .NET.
+
+## Architecture Diagramming
+
+- [draw.io (diagrams.net)](https://www.diagrams.net/) - Open-source diagramming editor for system architecture, network topologies, ER schemas, and UML with portable XML files.
+
+- [Mermaid](https://mermaid.js.org/) - JavaScript-based diagramming and charting tool that renders Markdown-inspired text definitions into diagrams in docs and GitHub.
+
+- [Draft1](https://www.draft1.ai/) - AI architecture diagram generator that turns plain-English descriptions (or optional Terraform, Kubernetes YAML, SQL, and Mermaid) into editable draw.io XML diagrams and structured technical documentation, with a free live demo, template gallery, and open-source [MCP server](https://github.com/abdelhadi-azouni/draft1-mcp).
