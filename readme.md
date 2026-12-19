@@ -350,3 +350,5 @@ A collection of videos based on distributed systems.
 ## Security
 
 - [Camada](https://www.camada.app/) - Keeps bad actors out of an app with logins, signups or a checkout. An SDK middleware reports request events, an AI analyst reviews whole sessions and writes a verdict with the evidence, and the app enforces the resulting blocklist in memory. MIT licensed SDKs for Node, Python, Go, PHP, Ruby, Java and .NET.
+
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python 3.10+ CLI and local stdio MCP server for symlink-safe SHA-256/Ed25519 release manifest verification, exact-decimal .NET vs SQL Server rounding tie-outs, and multiset duplicate-row reconciliation.
