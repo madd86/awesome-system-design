@@ -75,6 +75,8 @@ Started By Gabriel Leon de Mattos
 
 - [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html) - Good article about distributed systems as well as some of the potential tools.
 
+- [Domain-Driven Design in Go](https://sklinkert.github.io/go-ddd/) - Nine-chapter guide covering Onion Architecture, aggregates, CQRS, idempotent writes, and the transactional outbox pattern with a runnable Go reference codebase.
+
 ---
 
 # Books
