@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [System Design Map](https://butyavk.github.io/system-design/) - [Free 👍] - Course with 58 topics, 14 solved design problems and 16 labs. In each lab you watch a system fail, for example during a cache stampede or a retry storm, and compare it with a fixed version.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
