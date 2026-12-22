@@ -36,6 +36,7 @@ Started By Gabriel Leon de Mattos
 - [Hadoop Ecosystem](#Hadoop-Ecosystem)
 - [REST Framework](#REST-Framework)
 - [Security](#Security)
+- [Architecture Specifications](#Architecture-Specifications)
 
 [Bonus](#bonus)
 
@@ -350,3 +351,13 @@ A collection of videos based on distributed systems.
 ## Security
 
 - [Camada](https://www.camada.app/) - Keeps bad actors out of an app with logins, signups or a checkout. An SDK middleware reports request events, an AI analyst reviews whole sessions and writes a verdict with the evidence, and the app enforces the resulting blocklist in memory. MIT licensed SDKs for Node, Python, Go, PHP, Ruby, Java and .NET.
+
+## Architecture Specifications
+
+- [OpenAPI Specification](https://spec.openapis.org/oas/latest.html) - Standard, language-agnostic interface specification for HTTP APIs supporting automated validation, docs, and client/server code generation.
+
+- [AsyncAPI](https://www.asyncapi.com/) - Open-source specification and toolset for defining, validating, and documenting event-driven and message-broker architectures.
+
+- [arc42](https://arc42.org/) - Pragmatic, open-source template for documenting and communicating software and system architectures across distributed teams.
+
+- [MySpec](https://myspec.dev?utm_source=github&utm_medium=pr&utm_campaign=github-madd86-awesome-system-design) - Collaborative specification workspace for maintaining living architecture docs, API contracts, and system requirements accessible to engineering teams and coding agents over MCP.
