@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [sde.sh Distributed Systems Flight Simulator](https://sde.sh/playground) - Free browser simulator powered by the open-source MIT [@sdesh/sim-engine](https://github.com/sde-sh/sim-engine) for modeling 20k RPS spikes, cache stampedes, retry storms, and Raft quorum partitions alongside interactive system design lessons and calculators.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
