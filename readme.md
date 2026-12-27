@@ -75,6 +75,8 @@ Started By Gabriel Leon de Mattos
 
 - [Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html) - Good article about distributed systems as well as some of the potential tools.
 
+- [Designing Data Intensive Applications Notes](https://subygan.com/tech/practice/ddia/) - Detailed notes on chapters 1 to 5 of Kleppmann's Designing Data-Intensive Applications, covering reliability, scalability and maintainability, data models, storage engines, encoding and replication.
+
 ---
 
 # Books
