@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [We won a hackathon where the code was optional](https://jkartik.in/blog/mal4-hackathon-where-code-was-optional/) - A worked clinic booking design: what changed from the first idea, the decision records behind it, and the Postgres rule that stops double booking.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
