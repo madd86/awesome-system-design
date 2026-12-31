@@ -248,6 +248,8 @@ A collection of videos based on distributed systems.
 
 - [Azure Service Bus](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview) - A fully managed enterprise integration message broker.
 
+- [Outpost](https://github.com/hookdeck/outpost) - Open-source outbound webhooks and event destinations infrastructure supporting retries, filtering, and multi-destination delivery.
+
 ## Load Balancers
 
 ### Open Source Software
