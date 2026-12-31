@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [System Design Interview Questions](https://github.com/Ralpberry-Labs/system-design-interview-questions) - Free list of 50 system design interview questions, each with an answer outline, plus a 45-minute answer framework and a back-of-the-envelope estimation cheat sheet.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
