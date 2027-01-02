@@ -57,6 +57,8 @@ Started By Gabriel Leon de Mattos
 
 - [Practice system design problems using AI on Codemia.io](https://codemia.io) - A tool which allows you to practice system design problems interactively like an interview with AI. There's iterative feedback and final evaluation which scores your performance
 
+- [Interview Prep Resources](https://github.com/clozo-ai/interview-prep-resources) - Free open repository of worked system design breakdowns (in the order an interviewer asks them) and behavioural answer scripts, maintained by Interview Clozo.
+
 ## Advanced
 
 - [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computing) - Wikipedia article broadening the view of distributed system design.
